@@ -1,0 +1,6 @@
+android-sms-gateway[requests,encryption]
+pandas
+phonenumbers
+beautifulsoup4
+requests 
+google-genai
